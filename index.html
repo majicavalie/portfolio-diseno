@@ -75,13 +75,26 @@ header{padding:18px 5vw}nav{gap:22px;font-size:12px}
 .cols{grid-template-columns:1fr 1fr}.cols>div:last-child{grid-column:1/-1}
 .slide{grid-template-columns:1fr;padding:16px 5vw 0}.slide img{max-height:none}
 .arr{display:none}}
+@media(max-width:600px){
+html,body{overflow-x:hidden}
+header{padding:16px 4vw}
+nav{gap:5vw;font-size:11px;letter-spacing:0;white-space:nowrap;margin-left:auto}
+.home{font-size:12px;letter-spacing:.2em}
+body[data-v="inicio"] .home{display:none}
+#inicio.on{padding:0 6vw}
+#inicio h1{font-size:5.8vw;letter-spacing:.16em;line-height:1.7}
+#inicio h1 b{font-size:9.4vw;letter-spacing:.22em;margin-top:8px}
+.bar{padding:6px 4vw}
+.sec{padding:0 4vw 60px}
+.cap{font-size:15px}
+}
 </style>
 </head>
 <body data-v="inicio">
 <header>
   <a class="home" href="#/">MJC</a>
   <nav>
-    <a href="#/sobre-mi" data-n="sobre">Sobre mi</a>
+    <a href="#/sobre-mi" data-n="sobre">Sobre mí</a>
     <a href="#/trabajo" data-n="trabajo">Trabajo</a>
     <a href="#/contacto" data-n="contacto">Contacto</a>
   </nav>
@@ -89,11 +102,11 @@ header{padding:18px 5vw}nav{gap:22px;font-size:12px}
 
 <main>
 <section class="v on" id="inicio">
-  <h1>MARIA JIMENA CAVALIE<b>PORTFOLIO</b></h1>
+  <h1>MARÍA JIMENA CAVALIE<b>PORTFOLIO</b></h1>
 </section>
 
 <section class="v" id="sobre">
-  <p>Licenciada en Diseño Textil e indumentaria. En los últimos 10 años trabajé como encargada de producto en la industria textil, diseñadora de vestuario y diseñadora gráfica freelance y comencé a incursionar en el diseño ux/ui y desarrollo front-end.</p>
+  <p>Licenciada en Diseño Textil e Indumentaria. En los últimos 10 años trabajé como encargada de producto en la industria textil, diseñadora de vestuario y diseñadora gráfica freelance, y comencé a incursionar en el diseño UX/UI y desarrollo front-end.</p>
   <img src="img/sobre-mi.jpg" alt="Manos atando un delantal de algodón sobre una modelo, en blanco y negro">
 </section>
 
@@ -132,17 +145,17 @@ header{padding:18px 5vw}nav{gap:22px;font-size:12px}
       <div class="slide">
         <figure><img src="img/impostor-afiche.jpg" alt="Afiche de IMPOSTOR, puesta en acción, CCEBA"></figure>
         <figure><img src="img/impostor-foto.jpg" alt="Vestuario de IMPOSTOR en el museo">
-          <figcaption><b>Diseño y desarrollo de vestuario en presentación : “IMPOSTOR”- Puesta en acción.</b>Texto y dirección: Griselda Alvarez<br>Registro fotografico Julia Cohen<br>Sábado 28-09-2024 / Museo MACBA</figcaption></figure>
+          <figcaption><b>Diseño y desarrollo de vestuario en presentación: “IMPOSTOR” – Puesta en acción.</b>Texto y dirección: Griselda Alvarez<br>Registro fotográfico Julia Cohen<br>Sábado 28-09-2024 / Museo MACBA</figcaption></figure>
       </div>
       <div class="slide">
         <figure><img src="img/iris-foto.jpg" alt="Prueba de vestuario de IRIS">
-          <figcaption><b>Diseño y desarrollo de vestuario en presentación : “IRIS”</b>Texto y dirección: Griselda Alvarez<br>Prueba de vestuario 30-10-2021</figcaption></figure>
+          <figcaption><b>Diseño y desarrollo de vestuario en presentación: “IRIS”</b>Texto y dirección: Griselda Alvarez<br>Prueba de vestuario 30-10-2021</figcaption></figure>
         <figure><img src="img/iris-afiche.jpg" alt="Afiche de IRIS en La Noche de los Museos"></figure>
       </div>
       <div class="slide">
         <figure><img src="img/aurora-afiche.jpg" alt="Afiche de AURORA, puesta en acción, Colección Fortabat"></figure>
         <figure><img src="img/aurora-foto.jpg" alt="Intérprete con el vestido objeto de AURORA">
-          <figcaption><b>Diseño y desarrollo de vestuario en presentación : “AURORA”</b>Texto y dirección: Griselda Alvarez<br>Presentación: 25-10-2019</figcaption></figure>
+          <figcaption><b>Diseño y desarrollo de vestuario en presentación: “AURORA”</b>Texto y dirección: Griselda Alvarez<br>Presentación: 25-10-2019</figcaption></figure>
       </div>
     </div>
     <button class="arr n" aria-label="Siguiente">›</button>
